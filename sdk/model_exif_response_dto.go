@@ -37,7 +37,7 @@ type ExifResponseDto struct {
 	// F-number (aperture)
 	FNumber NullableFloat64 `json:"fNumber,omitempty"`
 	// File size in bytes
-	FileSizeInByte NullableInt32 `json:"fileSizeInByte,omitempty"`
+	FileSizeInByte NullableInt64 `json:"fileSizeInByte,omitempty"`
 	// Focal length in mm
 	FocalLength NullableFloat64 `json:"focalLength,omitempty"`
 	// ISO sensitivity
@@ -423,9 +423,9 @@ func (o *ExifResponseDto) UnsetFNumber() {
 }
 
 // GetFileSizeInByte returns the FileSizeInByte field value if set, zero value otherwise (both if not set or set to explicit null).
-func (o *ExifResponseDto) GetFileSizeInByte() int32 {
+func (o *ExifResponseDto) GetFileSizeInByte() int64 {
 	if o == nil || IsNil(o.FileSizeInByte.Get()) {
-		var ret int32
+		var ret int64
 		return ret
 	}
 	return *o.FileSizeInByte.Get()
@@ -434,7 +434,7 @@ func (o *ExifResponseDto) GetFileSizeInByte() int32 {
 // GetFileSizeInByteOk returns a tuple with the FileSizeInByte field value if set, nil otherwise
 // and a boolean to check if the value has been set.
 // NOTE: If the value is an explicit nil, `nil, true` will be returned
-func (o *ExifResponseDto) GetFileSizeInByteOk() (*int32, bool) {
+func (o *ExifResponseDto) GetFileSizeInByteOk() (*int64, bool) {
 	if o == nil {
 		return nil, false
 	}
@@ -450,8 +450,8 @@ func (o *ExifResponseDto) HasFileSizeInByte() bool {
 	return false
 }
 
-// SetFileSizeInByte gets a reference to the given NullableInt32 and assigns it to the FileSizeInByte field.
-func (o *ExifResponseDto) SetFileSizeInByte(v int32) {
+// SetFileSizeInByte gets a reference to the given NullableInt64 and assigns it to the FileSizeInByte field.
+func (o *ExifResponseDto) SetFileSizeInByte(v int64) {
 	o.FileSizeInByte.Set(&v)
 }
 // SetFileSizeInByteNil sets the value for FileSizeInByte to be an explicit nil
