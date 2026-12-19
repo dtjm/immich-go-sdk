@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 
 ### NewSyncAssetEditV1
 
-`func NewSyncAssetEditV1(action AssetEditAction, assetId string, id string, parameters map[string]interface{}, sequence int32, ) *SyncAssetEditV1`
+`func NewSyncAssetEditV1(action AssetEditAction, assetId string, id string, parameters map[string]*interface{}, sequence int32, ) *SyncAssetEditV1`
 
 NewSyncAssetEditV1 instantiates a new SyncAssetEditV1 object
 This constructor will assign default values to properties that have it defined,
@@ -91,20 +91,20 @@ SetId sets Id field to given value.
 
 ### GetParameters
 
-`func (o *SyncAssetEditV1) GetParameters() map[string]interface{}`
+`func (o *SyncAssetEditV1) GetParameters() map[string]*interface{}`
 
 GetParameters returns the Parameters field if non-nil, zero value otherwise.
 
 ### GetParametersOk
 
-`func (o *SyncAssetEditV1) GetParametersOk() (*map[string]interface{}, bool)`
+`func (o *SyncAssetEditV1) GetParametersOk() (*map[string]*interface{}, bool)`
 
 GetParametersOk returns a tuple with the Parameters field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetParameters
 
-`func (o *SyncAssetEditV1) SetParameters(v map[string]interface{})`
+`func (o *SyncAssetEditV1) SetParameters(v map[string]*interface{})`
 
 SetParameters sets Parameters field to given value.
 

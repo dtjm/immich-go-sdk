@@ -11,6 +11,8 @@ Name | Type | Description | Notes
 **MaintenanceMode** | **bool** | Whether maintenance mode is active | 
 **MapDarkStyleUrl** | **string** | Map dark style URL | 
 **MapLightStyleUrl** | **string** | Map light style URL | 
+**MinFaces** | **int32** | People min faces server default | 
+**OauthAccountManagementUrl** | Pointer to **string** | OAuth account management URL | [optional] [default to ""]
 **OauthButtonText** | **string** | OAuth button text | 
 **PublicUsers** | **bool** | Whether public user registration is enabled | 
 **TrashDays** | **int32** | Number of days before trashed assets are permanently deleted | 
@@ -20,7 +22,7 @@ Name | Type | Description | Notes
 
 ### NewServerConfigDto
 
-`func NewServerConfigDto(externalDomain string, isInitialized bool, isOnboarded bool, loginPageMessage string, maintenanceMode bool, mapDarkStyleUrl string, mapLightStyleUrl string, oauthButtonText string, publicUsers bool, trashDays int32, userDeleteDelay int32, ) *ServerConfigDto`
+`func NewServerConfigDto(externalDomain string, isInitialized bool, isOnboarded bool, loginPageMessage string, maintenanceMode bool, mapDarkStyleUrl string, mapLightStyleUrl string, minFaces int32, oauthButtonText string, publicUsers bool, trashDays int32, userDeleteDelay int32, ) *ServerConfigDto`
 
 NewServerConfigDto instantiates a new ServerConfigDto object
 This constructor will assign default values to properties that have it defined,
@@ -174,6 +176,51 @@ and a boolean to check if the value has been set.
 
 SetMapLightStyleUrl sets MapLightStyleUrl field to given value.
 
+
+### GetMinFaces
+
+`func (o *ServerConfigDto) GetMinFaces() int32`
+
+GetMinFaces returns the MinFaces field if non-nil, zero value otherwise.
+
+### GetMinFacesOk
+
+`func (o *ServerConfigDto) GetMinFacesOk() (*int32, bool)`
+
+GetMinFacesOk returns a tuple with the MinFaces field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMinFaces
+
+`func (o *ServerConfigDto) SetMinFaces(v int32)`
+
+SetMinFaces sets MinFaces field to given value.
+
+
+### GetOauthAccountManagementUrl
+
+`func (o *ServerConfigDto) GetOauthAccountManagementUrl() string`
+
+GetOauthAccountManagementUrl returns the OauthAccountManagementUrl field if non-nil, zero value otherwise.
+
+### GetOauthAccountManagementUrlOk
+
+`func (o *ServerConfigDto) GetOauthAccountManagementUrlOk() (*string, bool)`
+
+GetOauthAccountManagementUrlOk returns a tuple with the OauthAccountManagementUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetOauthAccountManagementUrl
+
+`func (o *ServerConfigDto) SetOauthAccountManagementUrl(v string)`
+
+SetOauthAccountManagementUrl sets OauthAccountManagementUrl field to given value.
+
+### HasOauthAccountManagementUrl
+
+`func (o *ServerConfigDto) HasOauthAccountManagementUrl() bool`
+
+HasOauthAccountManagementUrl returns a boolean if a field has been set.
 
 ### GetOauthButtonText
 

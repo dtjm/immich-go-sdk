@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Count** | **int32** | Number of assets tagged | 
+**Count** | **int32** | Number of assets tagged/untagged | 
 
 ## Methods
 

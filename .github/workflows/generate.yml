@@ -88,6 +88,7 @@ jobs:
           # primary API services (PartnersAPIService, JobsAPIService, etc.).
 
           rm -f sdk/api_deprecated.go
+          rm -f sdk/test/api_deprecated_test.go # references the removed DeprecatedAPI service
 
           # go.mod and go.sum are defined at the root of the project instead
           rm -f sdk/go.mod
@@ -104,6 +105,13 @@ jobs:
 
           # Remove the DeprecatedAPIService assignment in NewAPIClient
           sed -i '/^\s*c\.DeprecatedAPI = (\*DeprecatedAPIService)(&c\.common)$/d' sdk/client.go
+
+          # The spec bounds plain integer parameters with JavaScript's
+          # Number.MAX_SAFE_INTEGER (9007199254740991), but the generator types
+          # those parameters as int32, so the emitted range checks fail to
+          # compile. Cap them at MaxInt32; the original bound is unreachable
+          # for int32 anyway.
+          find sdk/ -name '*.go' -exec sed -i 's/> 9007199254740991/> 2147483647/g' {} +
 
       - name: Set up Go
         if: steps.changed.outputs.changed == 'true'

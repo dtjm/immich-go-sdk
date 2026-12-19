@@ -7,9 +7,9 @@ Name | Type | Description | Notes
 **AvatarColor** | Pointer to [**NullableUserAvatarColor**](UserAvatarColor.md) |  | [optional] 
 **Email** | **string** | User email | 
 **IsAdmin** | Pointer to **bool** | Grant admin privileges | [optional] 
-**Name** | **string** | User name | 
+**Name** | **NullableString** | User name | 
 **Notify** | Pointer to **bool** | Send notification email | [optional] 
-**Password** | **string** | User password | 
+**Password** | Pointer to **string** | User password (required unless OAuth is enabled) | [optional] 
 **PinCode** | Pointer to **NullableString** | PIN code | [optional] 
 **QuotaSizeInBytes** | Pointer to **NullableInt32** | Storage quota in bytes | [optional] 
 **ShouldChangePassword** | Pointer to **bool** | Require password change on next login | [optional] 
@@ -19,7 +19,7 @@ Name | Type | Description | Notes
 
 ### NewUserAdminCreateDto
 
-`func NewUserAdminCreateDto(email string, name string, password string, ) *UserAdminCreateDto`
+`func NewUserAdminCreateDto(email string, name NullableString, ) *UserAdminCreateDto`
 
 NewUserAdminCreateDto instantiates a new UserAdminCreateDto object
 This constructor will assign default values to properties that have it defined,
@@ -134,6 +134,16 @@ and a boolean to check if the value has been set.
 SetName sets Name field to given value.
 
 
+### SetNameNil
+
+`func (o *UserAdminCreateDto) SetNameNil(b bool)`
+
+ SetNameNil sets the value for Name to be an explicit nil
+
+### UnsetName
+`func (o *UserAdminCreateDto) UnsetName()`
+
+UnsetName ensures that no value is present for Name, not even an explicit nil
 ### GetNotify
 
 `func (o *UserAdminCreateDto) GetNotify() bool`
@@ -178,6 +188,11 @@ and a boolean to check if the value has been set.
 
 SetPassword sets Password field to given value.
 
+### HasPassword
+
+`func (o *UserAdminCreateDto) HasPassword() bool`
+
+HasPassword returns a boolean if a field has been set.
 
 ### GetPinCode
 

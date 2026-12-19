@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 
 ### NewQueueJobResponseDto
 
-`func NewQueueJobResponseDto(data map[string]interface{}, name JobName, timestamp int32, ) *QueueJobResponseDto`
+`func NewQueueJobResponseDto(data map[string]*interface{}, name JobName, timestamp int32, ) *QueueJobResponseDto`
 
 NewQueueJobResponseDto instantiates a new QueueJobResponseDto object
 This constructor will assign default values to properties that have it defined,
@@ -30,20 +30,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetData
 
-`func (o *QueueJobResponseDto) GetData() map[string]interface{}`
+`func (o *QueueJobResponseDto) GetData() map[string]*interface{}`
 
 GetData returns the Data field if non-nil, zero value otherwise.
 
 ### GetDataOk
 
-`func (o *QueueJobResponseDto) GetDataOk() (*map[string]interface{}, bool)`
+`func (o *QueueJobResponseDto) GetDataOk() (*map[string]*interface{}, bool)`
 
 GetDataOk returns a tuple with the Data field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetData
 
-`func (o *QueueJobResponseDto) SetData(v map[string]interface{})`
+`func (o *QueueJobResponseDto) SetData(v map[string]*interface{})`
 
 SetData sets Data field to given value.
 

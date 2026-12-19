@@ -8,14 +8,14 @@ Name | Type | Description | Notes
 **Width** | **int32** | Width of the crop | 
 **X** | **int32** | Top-Left X coordinate of crop | 
 **Y** | **int32** | Top-Left Y coordinate of crop | 
-**Angle** | **float32** | Rotation angle in degrees | 
+**Angle** | **int32** | Rotation angle in degrees | 
 **Axis** | [**MirrorAxis**](MirrorAxis.md) |  | 
 
 ## Methods
 
 ### NewAssetEditActionItemDtoParameters
 
-`func NewAssetEditActionItemDtoParameters(height int32, width int32, x int32, y int32, angle float32, axis MirrorAxis, ) *AssetEditActionItemDtoParameters`
+`func NewAssetEditActionItemDtoParameters(height int32, width int32, x int32, y int32, angle int32, axis MirrorAxis, ) *AssetEditActionItemDtoParameters`
 
 NewAssetEditActionItemDtoParameters instantiates a new AssetEditActionItemDtoParameters object
 This constructor will assign default values to properties that have it defined,
@@ -112,20 +112,20 @@ SetY sets Y field to given value.
 
 ### GetAngle
 
-`func (o *AssetEditActionItemDtoParameters) GetAngle() float32`
+`func (o *AssetEditActionItemDtoParameters) GetAngle() int32`
 
 GetAngle returns the Angle field if non-nil, zero value otherwise.
 
 ### GetAngleOk
 
-`func (o *AssetEditActionItemDtoParameters) GetAngleOk() (*float32, bool)`
+`func (o *AssetEditActionItemDtoParameters) GetAngleOk() (*int32, bool)`
 
 GetAngleOk returns a tuple with the Angle field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetAngle
 
-`func (o *AssetEditActionItemDtoParameters) SetAngle(v float32)`
+`func (o *AssetEditActionItemDtoParameters) SetAngle(v int32)`
 
 SetAngle sets Angle field to given value.
 

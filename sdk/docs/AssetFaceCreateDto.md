@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **ImageHeight** | **int32** | Image height in pixels | 
 **ImageWidth** | **int32** | Image width in pixels | 
 **PersonId** | **string** | Person ID | 
+**UserId** | Pointer to **string** | User ID | [optional] 
 **Width** | **int32** | Face bounding box width | 
 **X** | **int32** | Face bounding box X coordinate | 
 **Y** | **int32** | Face bounding box Y coordinate | 
@@ -131,6 +132,31 @@ and a boolean to check if the value has been set.
 
 SetPersonId sets PersonId field to given value.
 
+
+### GetUserId
+
+`func (o *AssetFaceCreateDto) GetUserId() string`
+
+GetUserId returns the UserId field if non-nil, zero value otherwise.
+
+### GetUserIdOk
+
+`func (o *AssetFaceCreateDto) GetUserIdOk() (*string, bool)`
+
+GetUserIdOk returns a tuple with the UserId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUserId
+
+`func (o *AssetFaceCreateDto) SetUserId(v string)`
+
+SetUserId sets UserId field to given value.
+
+### HasUserId
+
+`func (o *AssetFaceCreateDto) HasUserId() bool`
+
+HasUserId returns a boolean if a field has been set.
 
 ### GetWidth
 

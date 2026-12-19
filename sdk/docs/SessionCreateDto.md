@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**DeviceOS** | Pointer to **string** | Device OS | [optional] 
-**DeviceType** | Pointer to **string** | Device type | [optional] 
+**DeviceOS** | Pointer to **NullableString** | Device OS | [optional] 
+**DeviceType** | Pointer to **NullableString** | Device type | [optional] 
 **Duration** | Pointer to **int32** | Session duration in seconds | [optional] 
 
 ## Methods
@@ -52,6 +52,16 @@ SetDeviceOS sets DeviceOS field to given value.
 
 HasDeviceOS returns a boolean if a field has been set.
 
+### SetDeviceOSNil
+
+`func (o *SessionCreateDto) SetDeviceOSNil(b bool)`
+
+ SetDeviceOSNil sets the value for DeviceOS to be an explicit nil
+
+### UnsetDeviceOS
+`func (o *SessionCreateDto) UnsetDeviceOS()`
+
+UnsetDeviceOS ensures that no value is present for DeviceOS, not even an explicit nil
 ### GetDeviceType
 
 `func (o *SessionCreateDto) GetDeviceType() string`
@@ -77,6 +87,16 @@ SetDeviceType sets DeviceType field to given value.
 
 HasDeviceType returns a boolean if a field has been set.
 
+### SetDeviceTypeNil
+
+`func (o *SessionCreateDto) SetDeviceTypeNil(b bool)`
+
+ SetDeviceTypeNil sets the value for DeviceType to be an explicit nil
+
+### UnsetDeviceType
+`func (o *SessionCreateDto) UnsetDeviceType()`
+
+UnsetDeviceType ensures that no value is present for DeviceType, not even an explicit nil
 ### GetDuration
 
 `func (o *SessionCreateDto) GetDuration() int32`

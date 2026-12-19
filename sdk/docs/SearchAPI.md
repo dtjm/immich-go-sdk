@@ -285,7 +285,7 @@ Name | Type | Description  | Notes
 
 ## SearchAssets
 
-> SearchResponseDto SearchAssets(ctx).MetadataSearchDto(metadataSearchDto).Execute()
+> SearchResponseDto SearchAssets(ctx).MetadataSearchDto(metadataSearchDto).Key(key).Slug(slug).Execute()
 
 Search assets by metadata
 
@@ -305,10 +305,12 @@ import (
 
 func main() {
 	metadataSearchDto := *openapiclient.NewMetadataSearchDto() // MetadataSearchDto | 
+	key := "key_example" // string |  (optional)
+	slug := "slug_example" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.SearchAPI.SearchAssets(context.Background()).MetadataSearchDto(metadataSearchDto).Execute()
+	resp, r, err := apiClient.SearchAPI.SearchAssets(context.Background()).MetadataSearchDto(metadataSearchDto).Key(key).Slug(slug).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `SearchAPI.SearchAssets``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -330,6 +332,8 @@ Other parameters are passed through a pointer to a apiSearchAssetsRequest struct
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **metadataSearchDto** | [**MetadataSearchDto**](MetadataSearchDto.md) |  | 
+ **key** | **string** |  | 
+ **slug** | **string** |  | 
 
 ### Return type
 
@@ -389,7 +393,7 @@ func main() {
 	ocr := "ocr_example" // string | Filter by OCR text content (optional)
 	personIds := []string{"Inner_example"} // []string | Filter by person IDs (optional)
 	rating := int32(56) // int32 | Filter by rating [1-5], or null for unrated (optional)
-	size := int32(56) // int32 | Number of results to return (optional)
+	size := int32(56) // int32 | Number of results to return (optional) (default to 250)
 	state := "state_example" // string | Filter by state/province name (optional)
 	tagIds := []string{"Inner_example"} // []string | Filter by tag IDs (optional)
 	takenAfter := time.Now() // time.Time | Filter by taken date (after) (optional)
@@ -444,7 +448,7 @@ Name | Type | Description  | Notes
  **ocr** | **string** | Filter by OCR text content | 
  **personIds** | **[]string** | Filter by person IDs | 
  **rating** | **int32** | Filter by rating [1-5], or null for unrated | 
- **size** | **int32** | Number of results to return | 
+ **size** | **int32** | Number of results to return | [default to 250]
  **state** | **string** | Filter by state/province name | 
  **tagIds** | **[]string** | Filter by tag IDs | 
  **takenAfter** | **time.Time** | Filter by taken date (after) | 

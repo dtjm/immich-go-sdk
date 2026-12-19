@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 **AvatarColor** | Pointer to [**NullableUserAvatarColor**](UserAvatarColor.md) |  | [optional] 
 **Email** | Pointer to **string** | User email | [optional] 
 **IsAdmin** | Pointer to **bool** | Grant admin privileges | [optional] 
-**Name** | Pointer to **string** | User name | [optional] 
+**Name** | Pointer to **NullableString** | User name | [optional] 
 **Password** | Pointer to **string** | User password | [optional] 
 **PinCode** | Pointer to **NullableString** | PIN code | [optional] 
 **QuotaSizeInBytes** | Pointer to **NullableInt32** | Storage quota in bytes | [optional] 
@@ -143,6 +143,16 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
+### SetNameNil
+
+`func (o *UserAdminUpdateDto) SetNameNil(b bool)`
+
+ SetNameNil sets the value for Name to be an explicit nil
+
+### UnsetName
+`func (o *UserAdminUpdateDto) UnsetName()`
+
+UnsetName ensures that no value is present for Name, not even an explicit nil
 ### GetPassword
 
 `func (o *UserAdminUpdateDto) GetPassword() string`

@@ -7,6 +7,7 @@ Name | Type | Description | Notes
 **Action** | [**MaintenanceAction**](MaintenanceAction.md) |  | 
 **Active** | **bool** |  | 
 **Error** | Pointer to **string** |  | [optional] 
+**FutoBackupsJobId** | Pointer to **string** | FUTO Backups job ID | [optional] 
 **Progress** | Pointer to **int32** |  | [optional] 
 **Task** | Pointer to **string** |  | [optional] 
 
@@ -93,6 +94,31 @@ SetError sets Error field to given value.
 `func (o *MaintenanceStatusResponseDto) HasError() bool`
 
 HasError returns a boolean if a field has been set.
+
+### GetFutoBackupsJobId
+
+`func (o *MaintenanceStatusResponseDto) GetFutoBackupsJobId() string`
+
+GetFutoBackupsJobId returns the FutoBackupsJobId field if non-nil, zero value otherwise.
+
+### GetFutoBackupsJobIdOk
+
+`func (o *MaintenanceStatusResponseDto) GetFutoBackupsJobIdOk() (*string, bool)`
+
+GetFutoBackupsJobIdOk returns a tuple with the FutoBackupsJobId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFutoBackupsJobId
+
+`func (o *MaintenanceStatusResponseDto) SetFutoBackupsJobId(v string)`
+
+SetFutoBackupsJobId sets FutoBackupsJobId field to given value.
+
+### HasFutoBackupsJobId
+
+`func (o *MaintenanceStatusResponseDto) HasFutoBackupsJobId() bool`
+
+HasFutoBackupsJobId returns a boolean if a field has been set.
 
 ### GetProgress
 

@@ -28,7 +28,6 @@ Name | Type | Description | Notes
 **Owner** | Pointer to [**UserResponseDto**](UserResponseDto.md) |  | [optional] 
 **OwnerId** | **string** | Owner user ID | 
 **People** | Pointer to [**[]PersonResponseDto**](PersonResponseDto.md) |  | [optional] 
-**Resized** | Pointer to **bool** | Is resized | [optional] 
 **Stack** | Pointer to [**NullableAssetStackResponseDto**](AssetStackResponseDto.md) |  | [optional] 
 **Tags** | Pointer to [**[]TagResponseDto**](TagResponseDto.md) |  | [optional] 
 **Thumbhash** | **NullableString** | Thumbhash for thumbnail generation (base64) also used as the c query param for thumbnail cache busting. | 
@@ -620,31 +619,6 @@ SetPeople sets People field to given value.
 `func (o *AssetResponseDto) HasPeople() bool`
 
 HasPeople returns a boolean if a field has been set.
-
-### GetResized
-
-`func (o *AssetResponseDto) GetResized() bool`
-
-GetResized returns the Resized field if non-nil, zero value otherwise.
-
-### GetResizedOk
-
-`func (o *AssetResponseDto) GetResizedOk() (*bool, bool)`
-
-GetResizedOk returns a tuple with the Resized field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetResized
-
-`func (o *AssetResponseDto) SetResized(v bool)`
-
-SetResized sets Resized field to given value.
-
-### HasResized
-
-`func (o *AssetResponseDto) HasResized() bool`
-
-HasResized returns a boolean if a field has been set.
 
 ### GetStack
 

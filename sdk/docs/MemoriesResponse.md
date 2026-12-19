@@ -6,12 +6,13 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Duration** | **int32** | Memory duration in seconds | 
 **Enabled** | **bool** | Whether memories are enabled | 
+**SidebarWeb** | **bool** | Whether memories appear in web sidebar | 
 
 ## Methods
 
 ### NewMemoriesResponse
 
-`func NewMemoriesResponse(duration int32, enabled bool, ) *MemoriesResponse`
+`func NewMemoriesResponse(duration int32, enabled bool, sidebarWeb bool, ) *MemoriesResponse`
 
 NewMemoriesResponse instantiates a new MemoriesResponse object
 This constructor will assign default values to properties that have it defined,
@@ -64,6 +65,26 @@ and a boolean to check if the value has been set.
 `func (o *MemoriesResponse) SetEnabled(v bool)`
 
 SetEnabled sets Enabled field to given value.
+
+
+### GetSidebarWeb
+
+`func (o *MemoriesResponse) GetSidebarWeb() bool`
+
+GetSidebarWeb returns the SidebarWeb field if non-nil, zero value otherwise.
+
+### GetSidebarWebOk
+
+`func (o *MemoriesResponse) GetSidebarWebOk() (*bool, bool)`
+
+GetSidebarWebOk returns a tuple with the SidebarWeb field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSidebarWeb
+
+`func (o *MemoriesResponse) SetSidebarWeb(v bool)`
+
+SetSidebarWeb sets SidebarWeb field to given value.
 
 
 
